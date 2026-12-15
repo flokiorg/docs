@@ -1,4 +1,4 @@
-# The docs Worker's release: chabka-flokicoin builds this tar from each docs tag,
+# The docs Worker's release: the ops seat builds this tar from each docs tag,
 # beside the image, and puts its sha256 in the release PR on docs' cloudflare.yaml.
 worker:
   target: caddy            # the image's own stage, so the tag runs one Docusaurus build

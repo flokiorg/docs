@@ -10,14 +10,14 @@ entries are grouped by month, newest first, rather than by release.
 
 - The site builds with Docusaurus' faster bundler (`@docusaurus/faster`:
   Rspack, SWC, Lightning CSS), so the image and the Worker tar build well
-  under chabka-flokicoin's 55 min limit. v2026.11.22 passed it. The build
+  under the ops seat's 55 min limit. v2026.11.22 passed it. The build
   minifies again (`--no-minify` dropped).
 
 ## [v2026.11.16]
 
 ### Fixed
 
-- The build file is now named `Dockerfile`, so chabka-flokicoin can build the
+- The build file is now named `Dockerfile`, so the ops seat can build the
   release. It refused v2026.11.15: no Dockerfile at the repo's root.
 
 ## [v2026.11.15]
@@ -32,7 +32,7 @@ The first release cut from a tag.
 ### Changed
 
 - Releases are now cut on org-flokicoin's grasp: a `vYYYY.MM.DD` heading
-  here, then a tag of the same name on its merge commit. chabka-flokicoin
+  here, then a tag of the same name on its merge commit. The ops seat
   builds and deploys the tag. Cloudflare still publishes `main` until the cutover.
 
 ## [2026-10]
