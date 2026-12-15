@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-# Bases are pinned by digest: chabka-flokicoin deploys only pinned images.
+# Bases are pinned by digest: the ops seat deploys only pinned images.
 
 # Stage 1: Base image.
 ## Start with a base image containing NodeJS so we can build Docusaurus.
