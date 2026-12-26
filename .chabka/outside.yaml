@@ -1,7 +1,0 @@
-# The docs Worker's release: the ops seat builds this tar from each docs tag,
-# beside the image, and puts its sha256 in the release PR on docs' cloudflare.yaml.
-worker:
-  target: caddy            # the image's own stage, so the tag runs one Docusaurus build
-  dir: /var                # where that stage holds index.js and docusaurus/
-  modules: [index.js]      # the Worker's entry (main_module in cloudflare.yaml)
-  assets: docusaurus       # the static site, served by the ASSETS binding
