@@ -76,6 +76,10 @@ If you prefer Python, see `scripts/build_llm_corpus.py` (generates `static/downl
 
 ## Deployment
 
+The Dockerfile builds under `/build` and exports the generated site to `/assets`
+in a scratch image. A tagged release supplies these plain files to Cloudflare;
+the deployment is declared in `org-flokicoin` at `deploy/docs/`.
+
 Static hosting options include GitHub Pages, Netlify, Vercel, or any static server.
 
 - Build: `yarn build`
