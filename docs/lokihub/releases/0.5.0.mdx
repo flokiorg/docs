@@ -21,6 +21,22 @@ Your coins stay in your FLND node, on-chain and in its channels. What you lose i
 
 After a reset, the hub can't tell you what you owe to whom.
 
+## What We Have Tried
+
+On 29 December 2026 we tried these steps once, on a throwaway hub, with the published Linux servers and one made-up member balance.
+
+**Tried, and it worked:**
+
+- The backup, the reset, and going back to 0.4.0. The member's balance came back.
+- Starting 0.5.0 without a reset: it refuses to start and leaves the old database untouched.
+
+**Not tried yet:**
+
+- Paying members out.
+- Reconnecting a real node.
+- PostgreSQL.
+- The desktop app.
+
 ## Before You Upgrade
 
 ### 1. Settle With Your Members
