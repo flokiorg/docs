@@ -1,0 +1,69 @@
+---
+title: "Upgrade to Lokihub 0.5.0"
+description: Lokihub 0.5.0 needs a database reset. What a reset erases, and how to back up and settle with your members first.
+sidebar_label: "0.5.0"
+---
+
+:::danger Read this before you upgrade from 0.4.0
+Lokihub 0.5.0 does not start on a database from 0.4.0, and it cannot convert one. You have to start with an empty database, and that erases the hub's records. Back up and pay your members first.
+:::
+
+If you can't do that now, stay on 0.4.0 until you can.
+
+## What a Reset Erases
+
+Your coins stay in your FLND node, on-chain and in its channels. What you lose is the hub's record of whose they are:
+
+- **App connections**: every connected app stops working and has to be connected again.
+- **Member wallets and balances**: sub-wallets, circle wallets and JIT wallets, with what each one holds.
+- **Payment history.**
+- **Settings**: including the connection to your node, your relay and your unlock password.
+
+After a reset, the hub can't tell you what you owe to whom.
+
+## Before You Upgrade
+
+### 1. Settle With Your Members
+
+Skip this step if nobody else holds a balance on your hub.
+
+1. Tell your members the date, and ask them to stop receiving and to let unpaid invoices expire. If an old invoice is paid after the reset, the coins reach your node but the new hub doesn't know whose they are.
+2. Write down the balance of every sub-wallet, circle wallet and JIT wallet.
+3. Ask each member to send their balance to a wallet outside your hub. If someone can't, ask for an invoice from another wallet and pay it yourself.
+4. Wait for pending payments and swaps to finish, then check that every balance you owe is zero.
+
+:::warning
+Deleting a member's wallet does not pay the member. Any balance left in it goes back to your hub.
+:::
+
+### 2. Back Up
+
+1. Save the recovery phrase of your FLND node, if you haven't already. If Lokihub shows a recovery phrase under **Settings → Backup**, save that one too.
+2. Stop Lokihub completely.
+3. Copy the whole Lokihub data folder to a safe place. It holds the database, `nwc.db`, and any files beside it whose names start with `nwc.db`; keep them together.
+
+| System | Default data folder |
+| --- | --- |
+| Linux | `~/.local/share/lokihub` |
+| macOS | `~/Library/Application Support/lokihub` |
+| Windows | `%LOCALAPPDATA%\lokihub` |
+
+If you set `WORK_DIR`, the folder is there instead. If you set `DATABASE_URI`, back up the database it names: for PostgreSQL, use `pg_dump`.
+
+Keep the copy private, because it contains your hub's keys. Keep your 0.4.0 installer as well: 0.5.0 can't open this backup.
+
+## Reset and Upgrade
+
+1. With Lokihub stopped, check that your backup copy is complete.
+2. Move `nwc.db` and the files whose names start with `nwc.db` out of the data folder. With PostgreSQL, point `DATABASE_URI` to a new, empty database.
+3. Install 0.5.0 from the [GitHub release](https://github.com/flokiorg/lokihub/releases/tag/0.5.0) and start it.
+4. Set it up as a new hub: connect it to the same FLND node and choose a relay.
+5. Connect your apps again, and create new wallets for your members.
+
+## If You Need the Old Records
+
+Stop 0.5.0 and move its database files out of the data folder. Then put your backup back and start 0.4.0. It won't know about anything that happened after the backup.
+
+## Release Notes
+
+See the [full list of changes in 0.5.0](https://github.com/flokiorg/lokihub/releases/tag/0.5.0).
