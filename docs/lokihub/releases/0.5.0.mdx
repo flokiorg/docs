@@ -5,19 +5,23 @@ sidebar_label: "0.5.0"
 ---
 
 :::danger Read this before you upgrade from 0.4.0
-Lokihub 0.5.0 does not start on a database from 0.4.0, and it cannot convert one. You have to start with an empty database, and that erases the hub's records. Back up and pay your members first.
+Your coins and channels stay in your FLND node: the upgrade doesn't touch them.
+
+The hub's own records don't carry over. Lokihub 0.5.0 can't use a database from 0.4.0, so you start with an empty one, and the hub forgets what each member holds. Pay your members, let open swaps and channel orders finish, and back up first.
 :::
 
 If you can't do that now, stay on 0.4.0 until you can.
 
 ## What a Reset Erases
 
-Your coins stay in your FLND node, on-chain and in its channels. What you lose is the hub's record of whose they are:
+Your coins stay in your FLND node, on-chain and in its channels. The node also keeps everything about its open channels: their balances, peers and closing data. What you lose is what only the hub knows:
 
 - **App connections**: every connected app stops working and has to be connected again.
 - **Member wallets and balances**: sub-wallets, circle wallets and JIT wallets, with what each one holds.
-- **Payment history.**
-- **Settings**: including the connection to your node, your relay and your unlock password.
+- **Unfinished channel orders**: if you paid a provider (LSP) for a channel that isn't open yet, the order number is only in the hub. You need it to ask the provider about the order.
+- **Unfinished swaps**: coins in a swap have left your node until it finishes. The hub holds the swap's record and keys, and 0.5.0 has no swaps, so it can't finish or refund one.
+- **Payment history**, with the past channel orders and swaps.
+- **Settings**: including the connection to your node, your relay, your list of channel providers and your unlock password.
 
 After a reset, the hub can't tell you what you owe to whom.
 
@@ -41,18 +45,23 @@ On 29 December 2026 we tried these steps once, on a throwaway hub, with the publ
 
 ### 1. Settle With Your Members
 
-Skip this step if nobody else holds a balance on your hub.
+Skip this step if nobody else holds a balance on your hub. Steps 2 and 3 are for everyone.
 
 1. Tell your members the date, and ask them to stop receiving and to let unpaid invoices expire. If an old invoice is paid after the reset, the coins reach your node but the new hub doesn't know whose they are.
 2. Write down the balance of every sub-wallet, circle wallet and JIT wallet.
 3. Ask each member to send their balance to a wallet outside your hub. If someone can't, ask for an invoice from another wallet and pay it yourself.
-4. Wait for pending payments and swaps to finish, then check that every balance you owe is zero.
+4. Wait for pending payments to finish, then check that every balance you owe is zero.
 
 :::warning
 Deleting a member's wallet does not pay the member. Any balance left in it goes back to your hub.
 :::
 
-### 2. Back Up
+### 2. Finish Swaps and Channel Orders
+
+1. Wait until every swap is finished or refunded. Don't upgrade while one is open.
+2. Open the channel **Order History**. If you paid for a channel that isn't open yet, wait for it, or write down the order ID and the provider.
+
+### 3. Back Up
 
 1. Save the recovery phrase of your FLND node, if you haven't already. If Lokihub shows a recovery phrase under **Settings → Backup**, save that one too.
 2. Stop Lokihub completely.
