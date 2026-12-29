@@ -10,7 +10,7 @@ entries are grouped by month, newest first, rather than by release.
 
 - A page for Lokihub 0.5.0, where the update banner of 0.4.0 hubs links: the
   database reset it needs, what that erases, and how to back up and settle
-  first. English only for now.
+  first. It lists which steps were tried on a test hub. English only for now.
 
 ### Changed
 
