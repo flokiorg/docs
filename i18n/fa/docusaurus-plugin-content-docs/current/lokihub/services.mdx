@@ -23,7 +23,7 @@ Lokihub برای عملیات لایتنینگ، ارتباطات [NWC](https://
 - ایجاد کانال در لحظه (JIT)
 
 **در Lokihub:**
-از بین LSPهای جامعه انتخاب کنید یا مورد خود را اضافه کنید. LSPهای Lokihub از **مشخصات LSPS** (از [LSPS0 تا LSPS5](https://github.com/lightning/blips)) برای نقدینگی استاندارد شده استفاده می‌کنند.
+LSPها خود را در Nostr اعلام می‌کنند. موارد مورد اعتماد خود را علامت بزنید یا یکی را با کلید گره آن اضافه کنید. Lokihub فقط از همان‌ها استفاده می‌کند. LSPهای Lokihub از **مشخصات LSPS** (از [LSPS0 تا LSPS5](https://github.com/lightning/blips)) برای نقدینگی استاندارد شده استفاده می‌کنند.
 
 ### رله Nostr
 
@@ -41,153 +41,13 @@ Lokihub برای عملیات لایتنینگ، ارتباطات [NWC](https://
 **در Lokihub:**
 به هر کاوشگر بلوک سازگار با Flokicoin متصل شوید.
 
-### ویجت تابلوی پیام (Widget Messageboard)
+## برای ارائه‌دهندگان سرویس
 
-ویجت‌های چت تعاملی که اعضای جامعه می‌توانند در آن‌ها پیام‌هایی همراه با打赏 (zaps) ارسال کنند. وجوه جمع‌آوری شده می‌تواند برای ایردراپ‌های جامعه یا اهداف دیگر استفاده شود. می‌توانید چندین ویجت برای کانال‌های مختلف پیکربندی کنید.
+از نسخه 0.5.0 به بعد، Lokihub دیگر سرویس‌ها را از [flokiorg/lokihub-services](https://github.com/flokiorg/lokihub-services) نمی‌خواند. این مخزن برای کسانی که هنوز از نسخه 0.4.0 استفاده می‌کنند باقی می‌ماند و فقط اصلاحات مربوط به آن را می‌پذیرد، نه سرویس‌های جدید.
 
-**در Lokihub:**
-از تابلوی پیام‌های جامعه انتخاب کنید یا تابلوی خود را پیکربندی کنید.
-
-### سرویس سوآپ (Swap Service)
-
-**اختیاری** — تبادل وجوه بین کیف پول روی زنجیره و کانال‌های لایتنینگ.
-
-زمانی مفید است که نیاز دارید وجوه را از موجودی روی زنجیره به لایتنینگ منتقل کنید (loop in) یا از لایتنینگ به روی زنجیره برگردانید (loop out).
-
-**در Lokihub:**
-از رابط سوآپ داخلی که توسط ارائه‌دهنده سوآپ انتخابی شما پشتیبانی می‌شود، استفاده کنید.
-
-## برای ارائه‌دهندگان سرویس: سرویس خود را ثبت کنید
-
-دایرکتوری سرویس‌ها متن‌باز است و توسط جامعه نگهداری می‌شود.
-
-### ساختار مخزن
-
-پیکربندی سرویس‌ها در آدرس زیر قرار دارد: [flokiorg/lokihub-services](https://github.com/flokiorg/lokihub-services)
-
-```
-lokihub-services/
-├── services.json      # LSPها، رله‌ها، کاوشگرها
-├── rates.json         # نرخ‌های تبادل
-├── currencies.json    # ارزهای پشتیبانی شده
-└── info.json          # اطلاعات کلی و پیام روز (MOTD)
-```
-
-### افزودن یک سرویس
-
-**۱. فورک کردن مخزن**
-
-مخزن [flokiorg/lokihub-services](https://github.com/flokiorg/lokihub-services) را در GitHub فورک کنید.
-
-**۲. ویرایش `services.json`**
-
-سرویس خود را به بخش مربوطه اضافه کنید.
-
-#### افزودن یک LSP
-
-به آرایه `lsp` اضافه کنید:
-
-```json
-{
-  "name": "My LSP",
-  "uri": "pubkey@host:port",
-  "description": "پشتیبانی از کانال‌های JIT و نقدینگی ورودی"
-}
-```
-
-**فیلدها:**
-- `name` — نام نمایشی LSP شما
-- `uri` — رشته اتصال (`pubkey@host:port`)
-- `description` — توضیح کوتاهی از خدمات ارائه شده
-
-#### افزودن یک رله Nostr
-
-به آرایه `relay` اضافه کنید:
-
-```json
-{
-  "name": "My Relay",
-  "url": "wss://relay.example.com",
-  "description": "رله سریع Nostr برای NWC"
-}
-```
-
-**فیلدها:**
-- `name` — نام نمایشی
-- `url` — آدرس WebSocket
-- `description` — توضیح کوتاه
-
-#### افزودن یک کاوشگر بلوک
-
-به آرایه `explorer` اضافه کنید:
-
-```json
-{
-  "name": "My Explorer",
-  "url": "https://explorer.example.com",
-  "description": "کاوشگر بلاک‌چین Flokicoin"
-}
-```
-
-**فیلدها:**
-- `name` — نام نمایشی
-- `url` — آدرس HTTPS
-- `description` — توضیح کوتاه
-
-#### افزودن ویجت تابلوی پیام
-
-به آرایه `widget` اضافه کنید:
-
-```json
-{
-  "name": "Community Board",
-  "url": "nostr+walletconnect://b889...4f1?relay=wss://relay.example.com/v1&secret=79...a1",
-  "description": "وجوه جمع‌آوری شده در این تابلوی پیام برای جلسات ایردراپ و جوایز بازی‌ها در نظر گرفته شده است"
-}
-```
-
-**فیلدها:**
-- `name` — نام نمایشی
-- `url` — رشته اتصال NWC (`nostr+walletconnect://...`)
-- `description` — توضیح کوتاه
-
-**۳. ایجاد Pull Request**
-
-تغییرات خود را برای بررسی ارسال کنید.
-
-### فرآیند بررسی
-
-در Pull Requestها موارد زیر بررسی می‌شوند:
-- ساختار صحیح JSON
-- فعال بودن نقاط اتصال (endpoints) سرویس
-- دقت اطلاعات سرویس
-- پایداری و زمان آنلاین بودن (برای پیش‌فرض‌های جامعه)
-
-## شرح فایل‌ها
-
-### `services.json`
-
-فهرست سرویس‌های پیشنهادی جامعه:
-- **LSPs** — ارائه‌دهندگان سرویس لایتنینگ
-- **رله‌ها** — رله‌های Nostr برای NWC
-- **کاوشگرها** — کاوشگرهای بلوک
-- **ویجت‌ها** — تابلوی پیام‌های چت با قابلیت打赏 (zaps)
-- **سرویس‌های سوآپ** — سوآپ وجوه روی‌زنجیره/خارج‌زنجیره
-
-### `rates.json`
-
-نرخ‌های لحظه‌ای تبادل FLC (Flokicoin) در برابر ارزهای فیات.
-
-### `currencies.json`
-
-لیست ارزهای فیات پشتیبانی شده و نماد آن‌ها.
-
-### `info.json`
-
-اطلاعات کلی و پیام روز (MOTD) برای کاربران Lokihub.
+- **LSP** — گره خود را در Nostr اعلام کنید. Lokihub آن را همان‌جا پیدا می‌کند: [نحوه کار اعلان‌ها](https://github.com/flokiorg/lokihub/blob/main/docs/lokihub-services.md#where-the-lsp-list-comes-from).
+- **رله Nostr یا کاوشگر بلوک** — آن را به‌عنوان پیشنهاد داخلی در فایل [internal/seed/seed.yaml](https://github.com/flokiorg/lokihub/blob/main/internal/seed/seed.yaml) مخزن Lokihub پیشنهاد دهید: [نحوه ارسال تغییر](https://github.com/flokiorg/lokihub/blob/main/CONTRIBUTING.md). همراه نسخه بعدی Lokihub منتشر می‌شود.
 
 ## سوالی دارید؟
 
-- مخزن: [flokiorg/lokihub-services](https://github.com/flokiorg/lokihub-services)
-- گزارش مشکلات: [GitHub Issues](https://github.com/flokiorg/lokihub-services/issues)
 - جامعه کاربری: [Discord](https://flokicoin.org/discord) کانال #lokihub
