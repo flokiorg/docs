@@ -9,8 +9,9 @@ entries are grouped by month, newest first, rather than by release.
 ### Changed
 
 - Lokihub's Services page no longer asks for services in `lokihub-services`,
-  which Lokihub stopped reading in 0.5.0. It says where to propose one now, and
-  drops message boards and swaps, which 0.5.0 removed. All six languages.
+  which Lokihub stopped reading in 0.5.0. It says where to propose one now.
+- The Lokihub pages no longer offer message boards and swaps, which 0.5.0
+  removed. All six languages.
 - The site builds with Docusaurus' faster bundler (`@docusaurus/faster`:
   Rspack, SWC, Lightning CSS), so the image and the Worker tar build well
   under the ops seat's 55 min limit. v2026.11.22 passed it. The build
