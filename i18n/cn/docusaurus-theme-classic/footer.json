@@ -35,9 +35,9 @@
     "message": "Web of Fun",
     "description": "The label of footer link with label=Web of Fun linking to /wof"
   },
-  "link.item.label.Discord": {
-    "message": "Discord",
-    "description": "The label of footer link with label=Discord linking to https://flokicoin.org/discord"
+  "link.item.label.Join": {
+    "message": "加入",
+    "description": "The label of footer link with label=Join linking to /join"
   },
   "link.item.label.Nostr": {
     "message": "Nostr",

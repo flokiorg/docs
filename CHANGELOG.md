@@ -16,6 +16,9 @@ entries are grouped by month, newest first, rather than by release.
 
 ### Changed
 
+- No page links to Discord or Telegram any more: the owner moved the community to
+  Nostr. Those places now say that the way in opens soon and lead to the new page
+  /join. All six languages.
 - "Community" is no longer a heading or a name: the footer column reads "Connect",
   the tWallet page "Support", and Lokihub's resources "Ecosystem". All six
   languages.
