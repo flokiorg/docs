@@ -16,6 +16,8 @@ entries are grouped by month, newest first, rather than by release.
 
 ### Changed
 
+- The FEP page says where to send a FEP: a pull request on GitHub, with one answer
+  within three days. All six languages.
 - No page links to Discord or Telegram any more: the owner moved the community to
   Nostr. Those places now say that the way in opens soon and lead to the new page
   /join. All six languages.
