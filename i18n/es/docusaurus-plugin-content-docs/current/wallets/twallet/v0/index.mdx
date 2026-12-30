@@ -11,6 +11,10 @@ import Heading from '@theme/Heading';
 
 v0 es la línea heredada de tWallet. Se conecta a un servidor Electrum que indexa la cadena de bloques y atiende las consultas de la cartera.
 
+:::warning[Un servidor antiguo ya no existe]
+Si tu monedero está configurado con `electrum-flc.hashboard.space`, cámbialo a otro servidor antes de volver a usar el monedero. Ese servidor ha desaparecido para siempre. Para pasar a v1, crea allí un monedero nuevo y envíale tus monedas: v1 no puede leer una frase semilla de v0.
+:::
+
 ## Electrum
 - Electrum es un protocolo de cliente ligero: el servidor mantiene un índice; los clientes consultan saldos, historial y transmiten transacciones.
 - **Simplicidad**: Rápido de poner en marcha, sincronización mínima.

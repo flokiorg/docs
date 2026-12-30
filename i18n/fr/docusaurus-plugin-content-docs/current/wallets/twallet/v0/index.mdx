@@ -10,6 +10,10 @@ import { History } from 'lucide-react';
 
 v0 est la lignée héritée de tWallet. Elle se connecte à un serveur Electrum qui indexe la blockchain et répond aux requêtes du portefeuille.
 
+:::warning[Un ancien serveur n’existe plus]
+Si votre portefeuille est réglé sur `electrum-flc.hashboard.space`, remplacez-le par un autre serveur avant de réutiliser le portefeuille. Ce serveur a disparu pour de bon. Pour passer à v1, créez-y un nouveau portefeuille et envoyez-lui vos pièces : v1 ne peut pas lire une phrase de récupération v0.
+:::
+
 ## Electrum
 - Electrum est un protocole de client léger : le serveur maintient un index ; les clients interrogent les soldes, l'historique et diffusent les transactions.
 - **Simplicité** : Rapide à démarrer, synchronisation minimale.
