@@ -8,6 +8,8 @@ entries are grouped by month, newest first, rather than by release.
 
 ### Added
 
+- A page for tWallet 1.0.17. The tWallet v1 page downloads it, and the release
+  history lists it as the latest. All six languages.
 - A page for Lokihub 0.5.0, where the update banner of 0.4.0 hubs links: the
   database reset it needs, what that erases, and how to back up and settle
   first. It opens with what is safe, names what only the hub knows about
