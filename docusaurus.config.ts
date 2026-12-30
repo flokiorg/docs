@@ -249,18 +249,6 @@ const config: Config = {
             className: 'sponsorship-link no-external-icon',
           },
           {
-            to: 'https://flokicoin.org/discord',
-            position: 'right',
-            target: '_blank',
-            className: 'discord-link no-external-icon',
-          },
-          {
-            to: 'https://flokicoin.org/telegram',
-            position: 'right',
-            target: '_blank',
-            className: 'telegram-link no-external-icon',
-          },
-          {
             to: 'https://github.com/flokiorg',
             position: 'right',
             target: '_blank',
@@ -335,12 +323,8 @@ const config: Config = {
             title: 'Connect',
             items: [
               {
-                label: 'Discord',
-                to: 'https://flokicoin.org/discord',
-              },
-              {
-                label: 'Telegram',
-                to: 'https://flokicoin.org/telegram',
+                label: 'Join',
+                to: '/join',
               },
               {
                 label: 'GitHub',
