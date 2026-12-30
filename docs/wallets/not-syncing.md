@@ -13,6 +13,6 @@ First steps for tWallet and Lokinode:
 2. Update to the latest release: [tWallet](/wallets/twallet) or [Lokinode](/wallets/lokinode).
 3. In Lokinode, open Node Management: compare the block height with the network and read the application logs for errors.
 4. Lokinode and tWallet share the same data directory: run only one of them at a time.
-5. Still stuck? Ask in the community's help channel with the wallet, its version, your OS and the last log lines.
+5. Still stuck? Ask in #general in the Flokicoin community with the wallet, its version, your OS and the last log lines.
 
 Never share your recovery phrase, password or wallet files: nobody will ask for them.
