@@ -16,7 +16,8 @@ entries are grouped by month, newest first, rather than by release.
 
 ### Changed
 
-- Lokihub's resources page lists one Electrum server fewer. All six languages.
+- Lokihub's resources page lists one Electrum server fewer, and it and the pools
+  page one mining pool fewer. All six languages.
 - The FEP page says where to send a FEP: a pull request on GitHub, with one answer
   within three days. All six languages.
 - No page links to Discord or Telegram any more: the owner moved the community to
