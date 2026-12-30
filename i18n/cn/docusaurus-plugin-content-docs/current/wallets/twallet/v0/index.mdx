@@ -10,6 +10,10 @@ import { History } from 'lucide-react';
 
 v0 是 tWallet 的旧版本系列。它连接到 Electrum 服务器，由服务器索引区块链并处理钱包查询。
 
+:::warning[一个旧服务器已停用]
+如果您的钱包设置为 `electrum-flc.hashboard.space`，请在再次使用钱包之前改为其他服务器。该服务器已永久停用。要迁移到 v1，请在 v1 中创建一个新钱包，并把您的币转入其中：v1 无法读取 v0 的助记词。
+:::
+
 ## Electrum
 - Electrum 是一种轻客户端协议：服务器维护索引；客户端查询余额、历史记录并广播交易。
 - **优点**：简单，启动快，同步需求极小。
