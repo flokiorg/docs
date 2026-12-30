@@ -16,6 +16,9 @@ entries are grouped by month, newest first, rather than by release.
 
 ### Changed
 
+- "Community" is no longer a heading or a name: the footer column reads "Connect",
+  the tWallet page "Support", and Lokihub's resources "Ecosystem". All six
+  languages.
 - Lokihub's Services page no longer asks for services in `lokihub-services`,
   which Lokihub stopped reading in 0.5.0. It says where to propose one now.
 - The Lokihub pages no longer offer message boards and swaps, which 0.5.0

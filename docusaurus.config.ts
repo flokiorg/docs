@@ -332,7 +332,7 @@ const config: Config = {
             ],
           },
           {
-            title: 'Community',
+            title: 'Connect',
             items: [
               {
                 label: 'Discord',

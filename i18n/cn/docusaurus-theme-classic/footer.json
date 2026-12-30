@@ -7,9 +7,9 @@
     "message": "生态系统",
     "description": "The title of the footer links column with title=Ecosystem in the footer"
   },
-  "link.title.Community": {
-    "message": "社区",
-    "description": "The title of the footer links column with title=Community in the footer"
+  "link.title.Connect": {
+    "message": "联系我们",
+    "description": "The title of the footer links column with title=Connect in the footer"
   },
   "link.item.label.Get a Wallet": {
     "message": "获取钱包",

@@ -7,9 +7,9 @@
     "message": "Ecosistema",
     "description": "The title of the footer links column with title=Ecosystem in the footer"
   },
-  "link.title.Community": {
-    "message": "Comunidad",
-    "description": "The title of the footer links column with title=Community in the footer"
+  "link.title.Connect": {
+    "message": "Conecta",
+    "description": "The title of the footer links column with title=Connect in the footer"
   },
   "link.item.label.Get a Wallet": {
     "message": "Obtener un monedero",
