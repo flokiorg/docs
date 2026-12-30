@@ -20,6 +20,8 @@ entries are grouped by month, newest first, rather than by release.
   page one mining pool fewer. All six languages.
 - The tWallet v0 page says what to do if your wallet still uses an old Electrum
   server that is gone, and how to move to v1. All six languages.
+- The GMiner page no longer lists a mining pool that is gone, and the tWallet
+  v1 page names no default DNS server for Tor. All six languages.
 - The FEP page says where to send a FEP: a pull request on GitHub, with one answer
   within three days. All six languages.
 - No page links to Discord or Telegram any more: the owner moved the community to
