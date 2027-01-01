@@ -18,6 +18,9 @@ entries are grouped by month, newest first, rather than by release.
 
 ### Changed
 
+- The Lokinode page downloads v0.1.7, the current stable, instead of 0.1.6. It warns
+  that the Linux app opens no window, and says what was tested about going back from
+  v0.1.8. All six languages.
 - Lokihub's resources page lists one Electrum server fewer, and it and the pools
   page one mining pool fewer. All six languages.
 - The tWallet v0 page says what to do if your wallet still uses an old Electrum
