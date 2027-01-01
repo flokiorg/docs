@@ -28,21 +28,21 @@ import Heading from '@theme/Heading';
       </p>
 
       <div className="lokinode-download-buttons">
-        <a className="lokinode-btn lokinode-btn--win" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.6/lokinode-windows-v0.1.6.zip">
+        <a className="lokinode-btn lokinode-btn--win" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-windows-v0.1.7.zip">
           <Monitor size={24} className="lokinode-btn-icon" /> 
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">Windows</span>
             <span className="lokinode-btn-sub">.zip (64-bit)</span>
           </div>
         </a>
-        <a className="lokinode-btn lokinode-btn--mac" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.6/lokinode-macos-v0.1.6.dmg">
+        <a className="lokinode-btn lokinode-btn--mac" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-macos-v0.1.7.dmg">
           <Apple size={24} className="lokinode-btn-icon" />
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">macOS</span>
             <span className="lokinode-btn-sub">Intel & Apple Silicon</span>
           </div>
         </a>
-        <a className="lokinode-btn lokinode-btn--linux" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.6/lokinode-linux-amd64-v0.1.6.deb">
+        <a className="lokinode-btn lokinode-btn--linux" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-linux-amd64-v0.1.7.deb">
           <Terminal size={24} className="lokinode-btn-icon" />
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">Linux</span>
@@ -52,7 +52,7 @@ import Heading from '@theme/Heading';
       </div>
       
       <div className="lokinode-hero-meta">
-        <span className="meta-item"><Activity size={14} /> الإصدار 0.1.6</span>
+        <span className="meta-item"><Activity size={14} /> الإصدار 0.1.7</span>
         <Link className="meta-item" href="https://github.com/flokiorg/lokinode" style={{color: 'inherit', textDecoration: 'none'}}>
           <Shield size={14} /> مفتوح المصدر
         </Link>
@@ -261,6 +261,16 @@ Lokinode هو تطبيق سطح مكتب متعدد المنصات يوفر وا
 - **ملفات تعريف متعددة للنود**: قم بتشغيل وإدارة عدة نودات على نفس الجهاز. يتتبع Lokinode تلقائيًا أدلة البيانات والتكوينات الخاصة بك، مما يسمح لك بالتبديل بسرعة بين ملفات تعريف النود المختلفة.
 
 ## التثبيت والإعداد
+
+:::warning[Linux: النافذة لا تفتح]
+لا تفتح أي حزمة Linux حتى الإصدار v0.1.8 نافذتها، بما في ذلك v0.1.7. إلى أن يصدر إصدار مُصلَح، استخدم [tWallet](/wallets/twallet): فهو يشارك Lokinode مجلد البيانات الافتراضي.
+:::
+
+:::note[هل ثبّتّ الإصدار v0.1.8؟]
+الإصدار v0.1.8 إصدار تجريبي. لم نختبر الرجوع إلى v0.1.7 على البيانات نفسها إلا من نود كان يعمل. أما الرجوع من نود لا يبدأ فلم يُختبر.
+
+لا تستعد أبدًا نسخة قديمة من مجلد بياناتك إذا كانت لديك قنوات مفتوحة: فقد تخسر العملات الموجودة فيها.
+:::
 
 :::tip[هل أنت قادم من tWallet؟]
 إذا كنت تستخدم بالفعل [**tWallet**](/wallets/twallet)، **فلا داعي للهجرة**. عبارة الاستعادة المكونة من 24 كلمة متوافقة تمامًا. والأفضل من ذلك، نظرًا لأن كلا التطبيقين يشتركان في نفس أدلة البيانات الافتراضية، سيكتشف Lokinode تلقائيًا النود الموجود لديك. يمكنك ببساطة تشغيل التطبيق وتفعيل ملف تعريف النود الافتراضي الخاص بك مع **عدم الحاجة إلى أي إعداد**.
