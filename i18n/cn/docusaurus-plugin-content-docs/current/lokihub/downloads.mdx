@@ -15,13 +15,15 @@ sidebar_class_name: hidden
 :::warning[正在使用 0.4.0？]
 安装前请先阅读[升级步骤](/lokihub/releases/0.5.0)（英文）。您的币和通道仍保留在 FLND 节点中，但 Hub 需要一个全新的空数据库，因此会忘记每位成员持有的余额。
 
-如果您使用的是 0.5.0，直接覆盖安装即可：Hub 会保留其数据。
+如果您使用的是 0.5.0 或 0.5.1，直接覆盖安装即可：Hub 会保留其数据。
 :::
 
 ## 下载文件
 
-:::warning[Linux desktop app]
-AppImage 需要系统已安装 WebKitGTK：Ubuntu 24.04 为 4.1，Ubuntu 22.04 为 4.0。没有它，AppImage 会自行退出。RPM 包无安装或启动检查。
+:::warning[Linux 桌面版]
+- 在 Linux 上，0.5.2 之前的桌面安装包都无法打开窗口。
+- AppImage 需要您的系统已安装 WebKitGTK：否则应用启动后会立即退出。在 Ubuntu 上，`ubuntu24.04` 文件对应的软件包是 `libwebkit2gtk-4.1-0`，其余文件对应 `libwebkit2gtk-4.0-37`。
+- 我们尚未尝试安装或启动 RPM 包。
 :::
 
 ### 桌面版 (Desktop)
@@ -79,7 +81,7 @@ AppImage 需要系统已安装 WebKitGTK：Ubuntu 24.04 为 4.1，Ubuntu 22.04 �
   ```
 - **Debian/Ubuntu**:
   ```bash
-  sudo dpkg -i lokihub-*.deb
+  sudo apt install ./lokihub-*.deb
   ```
 - **Fedora/RHEL**:
   ```bash

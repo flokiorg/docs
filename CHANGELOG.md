@@ -8,6 +8,8 @@ entries are grouped by month, newest first, rather than by release.
 
 ### Added
 
+- A page for Lokihub 0.5.2, where the update banner of older hubs links: how to
+  upgrade, what AppImages need, and what was tested. English only for now.
 - A page for tWallet 1.0.17. The tWallet v1 page downloads it, and the release
   history lists it as the latest. All six languages.
 - A page for Lokihub 0.5.0, where the update banner of 0.4.0 hubs links: the
@@ -18,6 +20,9 @@ entries are grouped by month, newest first, rather than by release.
 
 ### Changed
 
+- The Lokihub pages download 0.5.2 instead of 0.4.0, with the builds for Ubuntu 24.04.
+  They say what an upgrade from 0.4.0 erases and that AppImages need WebKitGTK
+  installed. The macOS server link is gone: there is no such build. All six languages.
 - The Lokinode page downloads v0.1.7, the current stable, instead of 0.1.6. It warns
   that the Linux app opens no window, and says what was tested about going back from
   v0.1.8. All six languages.

@@ -15,13 +15,15 @@ Descargue la última versión de Lokihub para su sistema operativo.
 :::warning[¿Tiene la 0.4.0?]
 Lea [los pasos de actualización](/lokihub/releases/0.5.0) (en inglés) antes de instalar. Sus monedas y canales se quedan en su nodo FLND, pero el hub necesita una base de datos nueva y vacía, así que olvida lo que tiene cada miembro.
 
-Desde la 0.5.0, instale esta versión encima: su hub conserva sus datos.
+Desde la 0.5.0 o la 0.5.1, instale esta versión encima: su hub conserva sus datos.
 :::
 
 ## Archivos de descarga
 
-:::warning[Linux desktop app]
-El AppImage necesita WebKitGTK instalado en su sistema: 4.1 en Ubuntu 24.04, 4.0 en Ubuntu 22.04. Sin él, el AppImage se cierra solo. Los paquetes RPM no tienen comprobación de instalación ni de arranque.
+:::warning[Aplicación de escritorio Linux]
+- En Linux, ningún paquete de escritorio anterior a la 0.5.2 abre su ventana.
+- Una AppImage necesita que WebKitGTK esté instalado en su sistema: sin él, la aplicación se cierra justo después de arrancar. En Ubuntu, el paquete es `libwebkit2gtk-4.1-0` para los archivos `ubuntu24.04` y `libwebkit2gtk-4.0-37` para los demás.
+- No hemos probado a instalar ni a iniciar los paquetes RPM.
 :::
 
 ### Escritorio (Desktop)
@@ -79,7 +81,7 @@ Si su sistema operativo marca el binario como no verificado, es posible que deba
   ```
 - **Debian/Ubuntu**:
   ```bash
-  sudo dpkg -i lokihub-*.deb
+  sudo apt install ./lokihub-*.deb
   ```
 - **Fedora/RHEL**:
   ```bash

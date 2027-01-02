@@ -15,13 +15,15 @@ sidebar_class_name: hidden
 :::warning[هل لديك الإصدار 0.4.0؟]
 اقرأ [خطوات الترقية](/lokihub/releases/0.5.0) (بالإنجليزية) قبل التثبيت. تبقى عملاتك وقنواتك في عقدة FLND الخاصة بك، لكن Lokihub يحتاج إلى قاعدة بيانات جديدة وفارغة، لذلك ينسى ما يملكه كل عضو.
 
-من الإصدار 0.5.0، ثبّت هذا الإصدار فوقه: يحتفظ Lokihub ببياناته.
+من الإصدار 0.5.0 أو 0.5.1، ثبّت هذا الإصدار فوقه: يحتفظ Lokihub ببياناته.
 :::
 
 ## ملفات التحميل
 
-:::warning[Linux desktop app]
-يحتاج AppImage إلى تثبيت WebKitGTK على النظام: الإصدار 4.1 على Ubuntu 24.04، و4.0 على Ubuntu 22.04. بدونه يُغلق AppImage نفسه. حزم RPM ليس لها فحص للتثبيت أو التشغيل.
+:::warning[تطبيق سطح المكتب على Linux]
+- على Linux، لا تفتح أي حزمة سطح مكتب أقدم من 0.5.2 نافذتها.
+- يحتاج ملف AppImage إلى أن تكون WebKitGTK مثبتة على نظامك: بدونها يتوقف التطبيق مباشرة بعد التشغيل. على Ubuntu، الحزمة هي `libwebkit2gtk-4.1-0` لملفات `ubuntu24.04` و `libwebkit2gtk-4.0-37` لبقية الملفات.
+- لم نجرّب تثبيت حزم RPM أو تشغيلها.
 :::
 
 ### نسخة سطح المكتب (Desktop)
@@ -79,7 +81,7 @@ sidebar_class_name: hidden
   ```
 - **Debian/Ubuntu**:
   ```bash
-  sudo dpkg -i lokihub-*.deb
+  sudo apt install ./lokihub-*.deb
   ```
 - **Fedora/RHEL**:
   ```bash
