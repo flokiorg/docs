@@ -9,32 +9,51 @@ sidebar_class_name: hidden
 Téléchargez la dernière version de Lokihub pour votre système d'exploitation.
 
 :::release
-Dernière version : **0.4.0** — [Voir sur GitHub](https://github.com/flokiorg/lokihub/releases/tag/0.4.0)
+Dernière version : **0.5.2** — [Voir sur GitHub](https://github.com/flokiorg/lokihub/releases/tag/0.5.2)
+:::
+
+:::warning[Vous avez la 0.4.0 ?]
+Lisez [les étapes de mise à niveau](/lokihub/releases/0.5.0) (en anglais) avant d'installer. Vos pièces et vos canaux restent dans votre nœud FLND, mais le hub a besoin d'une nouvelle base de données vide : il oublie donc ce que possède chaque membre.
+
+Depuis la 0.5.0, installez cette version par-dessus : votre hub garde ses données.
 :::
 
 ## Fichiers à télécharger
 
+:::warning[Linux desktop app]
+L'AppImage a besoin de WebKitGTK installé sur votre système : 4.1 sur Ubuntu 24.04, 4.0 sur Ubuntu 22.04. Sans lui, l'AppImage se ferme seule. Les paquets RPM n'ont aucun contrôle d'installation ni de démarrage.
+:::
+
 ### Bureau (Desktop)
+
+Sous Linux, les fichiers dont le nom contient `ubuntu24.04` sont pour Ubuntu 24.04 et plus récent, et les autres systèmes avec WebKitGTK 4.1. Les autres ont besoin de WebKitGTK 4.0, comme sur Ubuntu 22.04.
 
 | Plateforme | Lien de téléchargement |
 | --- | --- |
-| Linux (RPM aarch64) | [lokihub-desktop-linux-aarch64-0.4.0.rpm](https://github.com/flokiorg/lokihub/releases/download/0.4.0/lokihub-desktop-linux-aarch64-0.4.0.rpm) |
-| Linux (AppImage amd64) | [lokihub-desktop-linux-amd64-0.4.0.AppImage](https://github.com/flokiorg/lokihub/releases/download/0.4.0/lokihub-desktop-linux-amd64-0.4.0.AppImage) |
-| Linux (Deb amd64) | [lokihub-desktop-linux-amd64-0.4.0.deb](https://github.com/flokiorg/lokihub/releases/download/0.4.0/lokihub-desktop-linux-amd64-0.4.0.deb) |
-| Linux (AppImage arm64) | [lokihub-desktop-linux-arm64-0.4.0.AppImage](https://github.com/flokiorg/lokihub/releases/download/0.4.0/lokihub-desktop-linux-arm64-0.4.0.AppImage) |
-| Linux (Deb arm64) | [lokihub-desktop-linux-arm64-0.4.0.deb](https://github.com/flokiorg/lokihub/releases/download/0.4.0/lokihub-desktop-linux-arm64-0.4.0.deb) |
-| Linux (RPM x86_64) | [lokihub-desktop-linux-x86_64-0.4.0.rpm](https://github.com/flokiorg/lokihub/releases/download/0.4.0/lokihub-desktop-linux-x86_64-0.4.0.rpm) |
-| macOS (Universel) | [lokihub-desktop-macos-0.4.0.dmg](https://github.com/flokiorg/lokihub/releases/download/0.4.0/lokihub-desktop-macos-0.4.0.dmg) |
-| Windows (x86_64) | [lokihub-desktop-windows-0.4.0.zip](https://github.com/flokiorg/lokihub/releases/download/0.4.0/lokihub-desktop-windows-0.4.0.zip) |
+| Linux (RPM aarch64) | [lokihub-desktop-linux-aarch64-0.5.2.rpm](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-linux-aarch64-0.5.2.rpm) |
+| Linux (AppImage amd64) | [lokihub-desktop-linux-amd64-0.5.2.AppImage](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-linux-amd64-0.5.2.AppImage) |
+| Linux (Deb amd64) | [lokihub-desktop-linux-amd64-0.5.2.deb](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-linux-amd64-0.5.2.deb) |
+| Linux (AppImage arm64) | [lokihub-desktop-linux-arm64-0.5.2.AppImage](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-linux-arm64-0.5.2.AppImage) |
+| Linux (Deb arm64) | [lokihub-desktop-linux-arm64-0.5.2.deb](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-linux-arm64-0.5.2.deb) |
+| Linux (RPM x86_64) | [lokihub-desktop-linux-x86_64-0.5.2.rpm](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-linux-x86_64-0.5.2.rpm) |
+| Linux (RPM aarch64, WebKitGTK 4.1) | [lokihub-desktop-linux-ubuntu24.04-aarch64-0.5.2.rpm](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-linux-ubuntu24.04-aarch64-0.5.2.rpm) |
+| Linux (AppImage amd64, WebKitGTK 4.1) | [lokihub-desktop-linux-ubuntu24.04-amd64-0.5.2.AppImage](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-linux-ubuntu24.04-amd64-0.5.2.AppImage) |
+| Linux (Deb amd64, WebKitGTK 4.1) | [lokihub-desktop-linux-ubuntu24.04-amd64-0.5.2.deb](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-linux-ubuntu24.04-amd64-0.5.2.deb) |
+| Linux (AppImage arm64, WebKitGTK 4.1) | [lokihub-desktop-linux-ubuntu24.04-arm64-0.5.2.AppImage](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-linux-ubuntu24.04-arm64-0.5.2.AppImage) |
+| Linux (Deb arm64, WebKitGTK 4.1) | [lokihub-desktop-linux-ubuntu24.04-arm64-0.5.2.deb](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-linux-ubuntu24.04-arm64-0.5.2.deb) |
+| Linux (RPM x86_64, WebKitGTK 4.1) | [lokihub-desktop-linux-ubuntu24.04-x86_64-0.5.2.rpm](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-linux-ubuntu24.04-x86_64-0.5.2.rpm) |
+| macOS (Universel) | [lokihub-desktop-macos-0.5.2.dmg](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-macos-0.5.2.dmg) |
+| Windows (x86_64) | [lokihub-desktop-windows-0.5.2.zip](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-desktop-windows-0.5.2.zip) |
 
 ### Serveur (Server)
 
 | Plateforme | Lien de téléchargement |
 | --- | --- |
-| Linux (amd64) | [lokihub-server-linux-amd64-0.4.0.tar.gz](https://github.com/flokiorg/lokihub/releases/download/0.4.0/lokihub-server-linux-amd64-0.4.0.tar.gz) |
-| Linux (arm64) | [lokihub-server-linux-arm64-0.4.0.tar.gz](https://github.com/flokiorg/lokihub/releases/download/0.4.0/lokihub-server-linux-arm64-0.4.0.tar.gz) |
-| macOS (Universel) | [lokihub-server-macos-0.4.0.zip](https://github.com/flokiorg/lokihub/releases/download/0.4.0/lokihub-server-macos-0.4.0.zip) |
-| Windows (x86_64) | [lokihub-server-windows-0.4.0.zip](https://github.com/flokiorg/lokihub/releases/download/0.4.0/lokihub-server-windows-0.4.0.zip) |
+| Linux (amd64) | [lokihub-server-linux-amd64-0.5.2.tar.gz](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-server-linux-amd64-0.5.2.tar.gz) |
+| Linux (arm64) | [lokihub-server-linux-arm64-0.5.2.tar.gz](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-server-linux-arm64-0.5.2.tar.gz) |
+| Windows (x86_64) | [lokihub-server-windows-0.5.2.zip](https://github.com/flokiorg/lokihub/releases/download/0.5.2/lokihub-server-windows-0.5.2.zip) |
+
+Il n'y a pas de version serveur pour macOS : utilisez-y l'application de bureau.
 
 ## Installation & Utilisation
 
