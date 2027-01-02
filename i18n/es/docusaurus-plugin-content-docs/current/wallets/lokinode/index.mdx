@@ -28,31 +28,31 @@ import Heading from '@theme/Heading';
       </p>
 
       <div className="lokinode-download-buttons">
-        <a className="lokinode-btn lokinode-btn--win" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-windows-v0.1.7.zip">
+        <a className="lokinode-btn lokinode-btn--win" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-windows-v0.1.9.zip">
           <Monitor size={24} className="lokinode-btn-icon" /> 
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">Windows</span>
             <span className="lokinode-btn-sub">.zip (64 bits)</span>
           </div>
         </a>
-        <a className="lokinode-btn lokinode-btn--mac" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-macos-v0.1.7.dmg">
+        <a className="lokinode-btn lokinode-btn--mac" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-macos-v0.1.9.dmg">
           <Apple size={24} className="lokinode-btn-icon" />
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">macOS</span>
             <span className="lokinode-btn-sub">Intel y Apple Silicon</span>
           </div>
         </a>
-        <a className="lokinode-btn lokinode-btn--linux" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-linux-amd64-v0.1.7.deb">
+        <a className="lokinode-btn lokinode-btn--linux" href="#downloads">
           <Terminal size={24} className="lokinode-btn-icon" />
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">Linux</span>
-            <span className="lokinode-btn-sub">.deb (Debian/Ubuntu)</span>
+            <span className="lokinode-btn-sub">amd64 / arm64</span>
           </div>
         </a>
       </div>
       
       <div className="lokinode-hero-meta">
-        <span className="meta-item"><Activity size={14} /> Versión 0.1.7</span>
+        <span className="meta-item"><Activity size={14} /> Versión 0.1.9</span>
         <Link className="meta-item" href="https://github.com/flokiorg/lokinode" style={{color: 'inherit', textDecoration: 'none'}}>
           <Shield size={14} /> Código Abierto
         </Link>
@@ -260,17 +260,55 @@ Lokinode es una aplicación de escritorio multiplataforma que proporciona una in
 - **Gestión de nodos**: Supervisa la altura del bloque, el estado de sincronización y el tip del mempool. Visualiza los registros de la aplicación directamente en la interfaz.
 - **Perfiles multi-nodo**: Ejecuta y gestiona varios nodos en la misma máquina. Lokinode rastrea automáticamente tus directorios de datos y configuraciones, lo que te permite cambiar rápidamente entre diferentes perfiles de nodo.
 
+<Heading as="h2" id="downloads">Descargas</Heading>
+
+v0.1.9 es la versión estable actual. Los botones de arriba y los archivos de abajo descargan esta versión.
+
+Linux: elige los archivos `ubuntu24.04` para Ubuntu 24.04 u otro sistema con WebKitGTK 4.1. Los demás archivos Linux necesitan WebKitGTK 4.0, como en Ubuntu 22.04. Elige amd64 (x86_64) o arm64 (aarch64) según tu procesador.
+
+| Plataforma | Descarga |
+| --- | --- |
+| Windows amd64 (x86_64) | [lokinode-windows-v0.1.9.zip](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-windows-v0.1.9.zip) |
+| macOS (Intel amd64 / Apple Silicon arm64) | [lokinode-macos-v0.1.9.dmg](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-macos-v0.1.9.dmg) |
+| Linux amd64 / WebKitGTK 4.0 / deb | [lokinode-linux-amd64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-amd64-v0.1.9.deb) |
+| Linux arm64 / WebKitGTK 4.0 / deb | [lokinode-linux-arm64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-arm64-v0.1.9.deb) |
+| Linux x86_64 / WebKitGTK 4.0 / rpm | [lokinode-linux-x86_64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-x86_64-v0.1.9.rpm) |
+| Linux aarch64 / WebKitGTK 4.0 / rpm | [lokinode-linux-aarch64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-aarch64-v0.1.9.rpm) |
+| Linux amd64 / WebKitGTK 4.0 / AppImage | [lokinode-linux-amd64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-amd64-v0.1.9.AppImage) |
+| Linux arm64 / WebKitGTK 4.0 / AppImage | [lokinode-linux-arm64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-arm64-v0.1.9.AppImage) |
+| Linux amd64 / WebKitGTK 4.1 / deb | [lokinode-linux-ubuntu24.04-amd64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-amd64-v0.1.9.deb) |
+| Linux arm64 / WebKitGTK 4.1 / deb | [lokinode-linux-ubuntu24.04-arm64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-arm64-v0.1.9.deb) |
+| Linux x86_64 / WebKitGTK 4.1 / rpm | [lokinode-linux-ubuntu24.04-x86_64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-x86_64-v0.1.9.rpm) |
+| Linux aarch64 / WebKitGTK 4.1 / rpm | [lokinode-linux-ubuntu24.04-aarch64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-aarch64-v0.1.9.rpm) |
+| Linux amd64 / WebKitGTK 4.1 / AppImage | [lokinode-linux-ubuntu24.04-amd64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-amd64-v0.1.9.AppImage) |
+| Linux arm64 / WebKitGTK 4.1 / AppImage | [lokinode-linux-ubuntu24.04-arm64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-arm64-v0.1.9.AppImage) |
+
+[Notas de la versión](https://github.com/flokiorg/lokinode/releases/tag/v0.1.9)
+
+:::warning[Requisitos y comprobaciones de Linux]
+Ningún paquete de escritorio Linux anterior a v0.1.9-rc1 abre su ventana. Usa la versión estable v0.1.9. Los AppImages necesitan WebKitGTK instalado en el sistema: `libwebkit2gtk-4.1-0` para los archivos `ubuntu24.04`, `libwebkit2gtk-4.0-37` para los demás (nombres de paquetes Ubuntu). Sin él, el AppImage termina. El `.deb` instala su dependencia automáticamente. Cada `.deb` y AppImage superó la comprobación de inicio y renderizado; no se ha probado la instalación ni el inicio de los RPM.
+:::
+
+## Actualizar desde v0.1.7
+
+1. Ten a mano tus 24 palabras de recuperación y una copia separada de `channel.backup`.
+2. Si `flnd.conf` define `tor.v2`, elimina esa línea: la opción ya no existe y el nodo no arranca con ella.
+3. Cierra Lokinode, incluido el proceso de la bandeja del sistema. Instala v0.1.9 sobre la versión anterior y conserva la carpeta de datos actual. No es necesario restablecer los datos.
+4. Inicia Lokinode y desbloquea tu monedero como antes. El primer inicio crea el índice de cabeceras de bloques una sola vez y puede tardar más.
+
+Los programas que usan los antiguos RPC `SendPayment`, `SendToRoute` o `TrackPayment` deben usar sus reemplazos V2. Lokihub ya usa V2.
+
+La prueba v0.1.7 → v0.1.9 → v0.1.7 → v0.1.9 con la base predeterminada pasó en una cadena privada con un canal abierto: conservó identidad y saldos, pagó en ambos sentidos tras cada etapa, actualizó el par y cerró el canal de forma cooperativa. También pasaron la instalación sobre la aplicación anterior y el inicio en Ubuntu 24.04 amd64. Esto no prueba la red real, la actualización o el regreso de la interfaz Windows/macOS, otras bases de datos ni la recuperación tras un fallo de inicio.
+
+## Volver a v0.1.7
+
+:::warning[Conserva los datos actuales de los canales]
+Con la base predeterminada, cierra Lokinode e instala v0.1.7 encima, usando la misma carpeta de datos actual. Nunca restaures una copia antigua de esa carpeta con canales abiertos: un estado obsoleto puede hacerte perder sus monedas. No vuelvas atrás si `db.backend` es `sqlite` o `postgres`: no se ha probado y la versión antigua podría confundir canales cerrados con abiertos. En Linux, v0.1.7 no abre su ventana, así que volver no proporciona una aplicación de escritorio utilizable.
+:::
+
+En Ajustes → Acerca de, «Join us» lleva a [la página de la comunidad](/join). Nuestra comunidad está en Nostr; el acceso se abrirá pronto.
+
 ## Instalación y configuración
-
-:::warning[Linux: la ventana no se abre]
-Ningún paquete de Linux hasta la v0.1.8 abre su ventana, incluida la v0.1.7. Hasta que salga una versión corregida, usa [tWallet](/wallets/twallet): comparte la carpeta de datos predeterminada de Lokinode.
-:::
-
-:::note[¿Instalaste la v0.1.8?]
-La v0.1.8 es una versión preliminar. Solo hemos probado a volver a la v0.1.7 con los mismos datos desde un nodo que funcionaba. Volver desde un nodo que no arranca no se ha probado.
-
-Nunca restaures una copia antigua de tu carpeta de datos si tienes canales abiertos: podrías perder las monedas que contienen.
-:::
 
 :::tip[¿Vienes de tWallet?]
 Si ya usas [**tWallet**](/wallets/twallet), **no es necesaria ninguna migración**. Tu frase semilla de 24 palabras es totalmente compatible. Mejor aún, debido a que ambas aplicaciones comparten los mismos directorios de datos predeterminados, Lokinode detectará automáticamente tu nodo existente. Simplemente puedes iniciar la aplicación y encender tu perfil de nodo predeterminado con **cero configuración requerida**.

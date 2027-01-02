@@ -28,31 +28,31 @@ import Heading from '@theme/Heading';
       </p>
 
       <div className="lokinode-download-buttons">
-        <a className="lokinode-btn lokinode-btn--win" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-windows-v0.1.7.zip">
+        <a className="lokinode-btn lokinode-btn--win" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-windows-v0.1.9.zip">
           <Monitor size={24} className="lokinode-btn-icon" /> 
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">Windows</span>
             <span className="lokinode-btn-sub">.zip (64-bit)</span>
           </div>
         </a>
-        <a className="lokinode-btn lokinode-btn--mac" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-macos-v0.1.7.dmg">
+        <a className="lokinode-btn lokinode-btn--mac" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-macos-v0.1.9.dmg">
           <Apple size={24} className="lokinode-btn-icon" />
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">macOS</span>
             <span className="lokinode-btn-sub">Intel & Apple Silicon</span>
           </div>
         </a>
-        <a className="lokinode-btn lokinode-btn--linux" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-linux-amd64-v0.1.7.deb">
+        <a className="lokinode-btn lokinode-btn--linux" href="#downloads">
           <Terminal size={24} className="lokinode-btn-icon" />
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">Linux</span>
-            <span className="lokinode-btn-sub">.deb (Debian/Ubuntu)</span>
+            <span className="lokinode-btn-sub">amd64 / arm64</span>
           </div>
         </a>
       </div>
       
       <div className="lokinode-hero-meta">
-        <span className="meta-item"><Activity size={14} /> الإصدار 0.1.7</span>
+        <span className="meta-item"><Activity size={14} /> الإصدار 0.1.9</span>
         <Link className="meta-item" href="https://github.com/flokiorg/lokinode" style={{color: 'inherit', textDecoration: 'none'}}>
           <Shield size={14} /> مفتوح المصدر
         </Link>
@@ -260,17 +260,55 @@ Lokinode هو تطبيق سطح مكتب متعدد المنصات يوفر وا
 - **إدارة النود**: مراقبة ارتفاع الكتلة، وحالة المزامنة، وتلميحات الـ mempool. عرض سجلات التطبيق مباشرة في الواجهة.
 - **ملفات تعريف متعددة للنود**: قم بتشغيل وإدارة عدة نودات على نفس الجهاز. يتتبع Lokinode تلقائيًا أدلة البيانات والتكوينات الخاصة بك، مما يسمح لك بالتبديل بسرعة بين ملفات تعريف النود المختلفة.
 
+<Heading as="h2" id="downloads">التنزيلات</Heading>
+
+الإصدار v0.1.9 هو الإصدار المستقر الحالي. تُنزّل الأزرار أعلاه والملفات أدناه هذا الإصدار.
+
+Linux: اختر ملفات `ubuntu24.04` لنظام Ubuntu 24.04 أو أي نظام يستخدم WebKitGTK 4.1. تحتاج ملفات Linux الأخرى إلى WebKitGTK 4.0، كما في Ubuntu 22.04. اختر amd64 (x86_64) أو arm64 (aarch64) بحسب معالجك.
+
+| المنصة | التنزيل |
+| --- | --- |
+| Windows amd64 (x86_64) | [lokinode-windows-v0.1.9.zip](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-windows-v0.1.9.zip) |
+| macOS (Intel amd64 / Apple Silicon arm64) | [lokinode-macos-v0.1.9.dmg](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-macos-v0.1.9.dmg) |
+| Linux amd64 / WebKitGTK 4.0 / deb | [lokinode-linux-amd64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-amd64-v0.1.9.deb) |
+| Linux arm64 / WebKitGTK 4.0 / deb | [lokinode-linux-arm64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-arm64-v0.1.9.deb) |
+| Linux x86_64 / WebKitGTK 4.0 / rpm | [lokinode-linux-x86_64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-x86_64-v0.1.9.rpm) |
+| Linux aarch64 / WebKitGTK 4.0 / rpm | [lokinode-linux-aarch64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-aarch64-v0.1.9.rpm) |
+| Linux amd64 / WebKitGTK 4.0 / AppImage | [lokinode-linux-amd64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-amd64-v0.1.9.AppImage) |
+| Linux arm64 / WebKitGTK 4.0 / AppImage | [lokinode-linux-arm64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-arm64-v0.1.9.AppImage) |
+| Linux amd64 / WebKitGTK 4.1 / deb | [lokinode-linux-ubuntu24.04-amd64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-amd64-v0.1.9.deb) |
+| Linux arm64 / WebKitGTK 4.1 / deb | [lokinode-linux-ubuntu24.04-arm64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-arm64-v0.1.9.deb) |
+| Linux x86_64 / WebKitGTK 4.1 / rpm | [lokinode-linux-ubuntu24.04-x86_64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-x86_64-v0.1.9.rpm) |
+| Linux aarch64 / WebKitGTK 4.1 / rpm | [lokinode-linux-ubuntu24.04-aarch64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-aarch64-v0.1.9.rpm) |
+| Linux amd64 / WebKitGTK 4.1 / AppImage | [lokinode-linux-ubuntu24.04-amd64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-amd64-v0.1.9.AppImage) |
+| Linux arm64 / WebKitGTK 4.1 / AppImage | [lokinode-linux-ubuntu24.04-arm64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-arm64-v0.1.9.AppImage) |
+
+[ملاحظات الإصدار](https://github.com/flokiorg/lokinode/releases/tag/v0.1.9)
+
+:::warning[متطلبات Linux ونطاق الفحص]
+لا تفتح حزم سطح المكتب Linux السابقة للإصدار v0.1.9-rc1 نافذتها. استخدم الإصدار المستقر v0.1.9. تحتاج ملفات AppImage إلى تثبيت WebKitGTK على النظام: `libwebkit2gtk-4.1-0` لملفات `ubuntu24.04` و`libwebkit2gtk-4.0-37` للملفات الأخرى (أسماء حزم Ubuntu). من دونه ينتهي AppImage. يثبّت `.deb` الاعتماد تلقائيًا. اجتازت كل حزمة `.deb` وAppImage فحص بدء التشغيل ورسم الصفحة؛ لم يُختبر تثبيت حزم RPM أو تشغيلها.
+:::
+
+## الترقية من v0.1.7
+
+1. احتفظ بكلمات الاسترداد الأربع والعشرين ونسخة منفصلة من `channel.backup` في متناول اليد.
+2. إذا كان `flnd.conf` يضبط `tor.v2`، فاحذف ذلك السطر: أُزيل الخيار ولا تبدأ العقدة بوجوده.
+3. أغلق Lokinode، بما في ذلك عملية علبة النظام. ثبّت v0.1.9 فوق الإصدار القديم واحتفظ بمجلد البيانات الحالي. لا حاجة إلى إعادة ضبط البيانات.
+4. شغّل Lokinode وافتح محفظتك كالمعتاد. ينشئ التشغيل الأول فهرس ترويسات الكتل مرة واحدة وقد يستغرق وقتًا أطول.
+
+يجب أن تنتقل البرامج التي تستخدم استدعاءات RPC القديمة `SendPayment` أو `SendToRoute` أو `TrackPayment` إلى بدائلها V2. يستخدم Lokihub بالفعل V2.
+
+نجح اختبار v0.1.7 → v0.1.9 → v0.1.7 → v0.1.9 بقاعدة البيانات الافتراضية على سلسلة خاصة مع قناة مفتوحة: احتُفظ بالهوية والأرصدة ونجحت مدفوعات بالاتجاهين بعد كل مرحلة، ثم ترقية الطرف الآخر والإغلاق التعاوني. نجح أيضًا تثبيت التطبيق فوق القديم وتشغيله على Ubuntu 24.04 amd64. لا يشمل هذا اختبار شبكة فعلية أو ترقية واجهة Windows/macOS والرجوع منها أو قواعد البيانات البديلة أو التعافي بعد فشل بدء التشغيل.
+
+## الرجوع إلى v0.1.7
+
+:::warning[احتفظ ببيانات القنوات الحالية]
+مع قاعدة البيانات الافتراضية، أغلق Lokinode وثبّت v0.1.7 فوقه مع استخدام مجلد البيانات الحالي نفسه. لا تستعد أبدًا نسخة قديمة من ذلك المجلد مع قنوات مفتوحة: قد تفقد عملاتها بسبب حالة قناة قديمة. لا ترجع إذا كان `db.backend` يساوي `sqlite` أو `postgres`: لم يُختبر ذلك وقد يعتبر الإصدار القديم القنوات المغلقة مفتوحة. على Linux لا يفتح v0.1.7 نافذته، لذا لا يمنحك الرجوع تطبيق سطح مكتب قابلًا للاستخدام.
+:::
+
+في الإعدادات ← حول، يؤدي «Join us» إلى [صفحة المجتمع](/join). مجتمعنا على Nostr؛ سيفتح المدخل قريبًا.
+
 ## التثبيت والإعداد
-
-:::warning[Linux: النافذة لا تفتح]
-لا تفتح أي حزمة Linux حتى الإصدار v0.1.8 نافذتها، بما في ذلك v0.1.7. إلى أن يصدر إصدار مُصلَح، استخدم [tWallet](/wallets/twallet): فهو يشارك Lokinode مجلد البيانات الافتراضي.
-:::
-
-:::note[هل ثبّتّ الإصدار v0.1.8؟]
-الإصدار v0.1.8 إصدار تجريبي. لم نختبر الرجوع إلى v0.1.7 على البيانات نفسها إلا من نود كان يعمل. أما الرجوع من نود لا يبدأ فلم يُختبر.
-
-لا تستعد أبدًا نسخة قديمة من مجلد بياناتك إذا كانت لديك قنوات مفتوحة: فقد تخسر العملات الموجودة فيها.
-:::
 
 :::tip[هل أنت قادم من tWallet؟]
 إذا كنت تستخدم بالفعل [**tWallet**](/wallets/twallet)، **فلا داعي للهجرة**. عبارة الاستعادة المكونة من 24 كلمة متوافقة تمامًا. والأفضل من ذلك، نظرًا لأن كلا التطبيقين يشتركان في نفس أدلة البيانات الافتراضية، سيكتشف Lokinode تلقائيًا النود الموجود لديك. يمكنك ببساطة تشغيل التطبيق وتفعيل ملف تعريف النود الافتراضي الخاص بك مع **عدم الحاجة إلى أي إعداد**.

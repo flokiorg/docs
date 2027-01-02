@@ -28,31 +28,31 @@ import Heading from '@theme/Heading';
       </p>
 
       <div className="lokinode-download-buttons">
-        <a className="lokinode-btn lokinode-btn--win" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-windows-v0.1.7.zip">
+        <a className="lokinode-btn lokinode-btn--win" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-windows-v0.1.9.zip">
           <Monitor size={24} className="lokinode-btn-icon" /> 
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">ویندوز</span>
             <span className="lokinode-btn-sub">.zip (۶۴ بیتی)</span>
           </div>
         </a>
-        <a className="lokinode-btn lokinode-btn--mac" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-macos-v0.1.7.dmg">
+        <a className="lokinode-btn lokinode-btn--mac" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-macos-v0.1.9.dmg">
           <Apple size={24} className="lokinode-btn-icon" />
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">مک‌او‌اس (macOS)</span>
             <span className="lokinode-btn-sub">Intel و Apple Silicon</span>
           </div>
         </a>
-        <a className="lokinode-btn lokinode-btn--linux" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-linux-amd64-v0.1.7.deb">
+        <a className="lokinode-btn lokinode-btn--linux" href="#downloads">
           <Terminal size={24} className="lokinode-btn-icon" />
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">Linux</span>
-            <span className="lokinode-btn-sub">.deb (Debian/Ubuntu)</span>
+            <span className="lokinode-btn-sub">amd64 / arm64</span>
           </div>
         </a>
       </div>
       
       <div className="lokinode-hero-meta">
-        <span className="meta-item"><Activity size={14} /> نسخه 0.1.7</span>
+        <span className="meta-item"><Activity size={14} /> نسخه 0.1.9</span>
         <Link className="meta-item" href="https://github.com/flokiorg/lokinode" style={{color: 'inherit', textDecoration: 'none'}}>
           <Shield size={14} /> متن‌باز
         </Link>
@@ -260,17 +260,55 @@ Lokinode یک برنامه دسکتاپ چند پلتفرمی است که یک �
 - **مدیریت نود**: ارتفاع بلوک، وضعیت همگام‌سازی و وضعیت استخر تراکنش‌ها (mempool) را نظارت کنید. گزارش‌های برنامه را مستقیماً در رابط کاربری مشاهده کنید.
 - **پروفایل‌های چند نود**: چندین نود را روی یک دستگاه اجرا و مدیریت کنید. Lokinode به طور خودکار دایرکتوری‌های داده و تنظیمات شما را ردیابی می‌کند و به شما امکان می‌دهد سریعاً بین پروفایل‌های مختلف نود سوئیچ کنید.
 
+<Heading as="h2" id="downloads">دانلودها</Heading>
+
+نسخه v0.1.9 نسخه پایدار کنونی است. دکمه‌های بالا و فایل‌های زیر همین نسخه را دانلود می‌کنند.
+
+لینوکس: برای Ubuntu 24.04 یا سیستم دیگری با WebKitGTK 4.1، فایل‌های `ubuntu24.04` را انتخاب کنید. فایل‌های دیگر لینوکس به WebKitGTK 4.0 نیاز دارند، مانند Ubuntu 22.04. بسته به پردازنده، amd64 (x86_64) یا arm64 (aarch64) را انتخاب کنید.
+
+| پلتفرم | دانلود |
+| --- | --- |
+| Windows amd64 (x86_64) | [lokinode-windows-v0.1.9.zip](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-windows-v0.1.9.zip) |
+| macOS (Intel amd64 / Apple Silicon arm64) | [lokinode-macos-v0.1.9.dmg](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-macos-v0.1.9.dmg) |
+| Linux amd64 / WebKitGTK 4.0 / deb | [lokinode-linux-amd64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-amd64-v0.1.9.deb) |
+| Linux arm64 / WebKitGTK 4.0 / deb | [lokinode-linux-arm64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-arm64-v0.1.9.deb) |
+| Linux x86_64 / WebKitGTK 4.0 / rpm | [lokinode-linux-x86_64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-x86_64-v0.1.9.rpm) |
+| Linux aarch64 / WebKitGTK 4.0 / rpm | [lokinode-linux-aarch64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-aarch64-v0.1.9.rpm) |
+| Linux amd64 / WebKitGTK 4.0 / AppImage | [lokinode-linux-amd64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-amd64-v0.1.9.AppImage) |
+| Linux arm64 / WebKitGTK 4.0 / AppImage | [lokinode-linux-arm64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-arm64-v0.1.9.AppImage) |
+| Linux amd64 / WebKitGTK 4.1 / deb | [lokinode-linux-ubuntu24.04-amd64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-amd64-v0.1.9.deb) |
+| Linux arm64 / WebKitGTK 4.1 / deb | [lokinode-linux-ubuntu24.04-arm64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-arm64-v0.1.9.deb) |
+| Linux x86_64 / WebKitGTK 4.1 / rpm | [lokinode-linux-ubuntu24.04-x86_64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-x86_64-v0.1.9.rpm) |
+| Linux aarch64 / WebKitGTK 4.1 / rpm | [lokinode-linux-ubuntu24.04-aarch64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-aarch64-v0.1.9.rpm) |
+| Linux amd64 / WebKitGTK 4.1 / AppImage | [lokinode-linux-ubuntu24.04-amd64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-amd64-v0.1.9.AppImage) |
+| Linux arm64 / WebKitGTK 4.1 / AppImage | [lokinode-linux-ubuntu24.04-arm64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-arm64-v0.1.9.AppImage) |
+
+[یادداشت‌های انتشار](https://github.com/flokiorg/lokinode/releases/tag/v0.1.9)
+
+:::warning[نیازمندی‌ها و دامنه بررسی لینوکس]
+هیچ بسته دسکتاپ لینوکس پیش از v0.1.9-rc1 پنجره خود را باز نمی‌کند. از نسخه پایدار v0.1.9 استفاده کنید. AppImage به نصب WebKitGTK روی سیستم نیاز دارد: `libwebkit2gtk-4.1-0` برای فایل‌های `ubuntu24.04` و `libwebkit2gtk-4.0-37` برای فایل‌های دیگر (نام بسته‌ها در Ubuntu). بدون آن، AppImage خارج می‌شود. بسته `.deb` وابستگی خود را خودکار نصب می‌کند. همه بسته‌های `.deb` و AppImage بررسی شروع و نمایش صفحه را گذرانده‌اند؛ نصب و اجرای RPM آزمایش نشده است.
+:::
+
+## ارتقا از v0.1.7
+
+1. ۲۴ کلمه بازیابی و یک نسخه جداگانه از `channel.backup` را در دسترس داشته باشید.
+2. اگر `flnd.conf` گزینه `tor.v2` را تنظیم کرده است، آن خط را حذف کنید: این گزینه حذف شده و گره با وجود آن شروع نمی‌شود.
+3. Lokinode را، از جمله فرایند سینی سیستم، ببندید. نسخه v0.1.9 را روی نسخه قبلی نصب کنید و پوشه داده کنونی را نگه دارید. نیازی به بازنشانی داده نیست.
+4. Lokinode را اجرا کنید و قفل کیف پول را مثل قبل باز کنید. اجرای اول یک بار نمایه سرآیند بلوک‌ها را می‌سازد و ممکن است بیشتر طول بکشد.
+
+برنامه‌هایی که RPCهای قدیمی `SendPayment`، `SendToRoute` یا `TrackPayment` را صدا می‌زنند باید از جایگزین‌های V2 استفاده کنند. Lokihub از قبل V2 را به کار می‌برد.
+
+آزمایش v0.1.7 → v0.1.9 → v0.1.7 → v0.1.9 با پایگاه داده پیش‌فرض روی زنجیره خصوصی و کانال باز موفق بود: هویت و موجودی‌ها حفظ شد، پرداخت دوطرفه پس از هر مرحله، ارتقای همتا و بستن توافقی کانال موفق بود. نصب روی برنامه قبلی و اجرای آن در Ubuntu 24.04 amd64 نیز موفق بود. این آزمایش شبکه واقعی، ارتقا یا بازگشت رابط Windows/macOS، پایگاه داده جایگزین یا بازیابی پس از شکست شروع را پوشش نمی‌دهد.
+
+## بازگشت به v0.1.7
+
+:::warning[داده کنونی کانال‌ها را نگه دارید]
+با پایگاه داده پیش‌فرض، Lokinode را ببندید و v0.1.7 را روی آن نصب کنید و همان پوشه داده کنونی را به کار ببرید. با کانال باز هرگز نسخه قدیمی آن پوشه را بازیابی نکنید: وضعیت قدیمی کانال می‌تواند باعث از دست رفتن سکه‌های آن شود. اگر `db.backend` برابر `sqlite` یا `postgres` است، بازنگردید: آزمایش نشده و نسخه قدیمی ممکن است کانال بسته را باز تلقی کند. در لینوکس v0.1.7 پنجره‌ای باز نمی‌کند، پس بازگشت برنامه دسکتاپ قابل استفاده‌ای فراهم نمی‌کند.
+:::
+
+در تنظیمات ← درباره، «Join us» به [صفحه جامعه](/join) می‌رود. جامعه ما در Nostr است؛ راه ورود به‌زودی باز می‌شود.
+
 ## نصب و راه‌اندازی
-
-:::warning[لینوکس: پنجره باز نمی‌شود]
-هیچ‌یک از بسته‌های لینوکس تا نسخه v0.1.8 پنجره خود را باز نمی‌کند، از جمله v0.1.7. تا انتشار نسخه اصلاح‌شده، از [tWallet](/wallets/twallet) استفاده کنید: پوشه داده پیش‌فرض آن با Lokinode مشترک است.
-:::
-
-:::note[نسخه v0.1.8 را نصب کرده‌اید؟]
-نسخه v0.1.8 پیش‌انتشار است. بازگشت به v0.1.7 با همان داده‌ها را فقط از نودی که درست کار می‌کرد آزمایش کرده‌ایم. بازگشت از نودی که اجرا نمی‌شود آزمایش نشده است.
-
-اگر کانال باز دارید، هرگز نسخه قدیمی پوشه داده خود را برنگردانید: ممکن است سکه‌های داخل آن‌ها را از دست بدهید.
-:::
 
 :::tip[از tWallet می‌آیید؟]
 اگر قبلاً از [**tWallet**](/wallets/twallet) استفاده می‌کنید، **نیازی به مهاجرت نیست**. عبارت بازیابی ۲۴ کلمه‌ای شما کاملاً سازگار است. حتی بهتر از آن، از آنجایی که هر دو برنامه از دایرکتوری‌های داده پیش‌فرض یکسانی استفاده می‌کنند، Lokinode به طور خودکار نود موجود شما را شناسایی می‌کند. شما می‌توانید به سادگی برنامه را اجرا کرده و پروفایل نود پیش‌فرض خود را **بدون نیاز به هیچ تنظیمی** روشن کنید.

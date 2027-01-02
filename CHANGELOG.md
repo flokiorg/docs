@@ -20,6 +20,9 @@ entries are grouped by month, newest first, rather than by release.
 
 ### Changed
 
+- LokiNode downloads now offer stable v0.1.9 on Windows, macOS and all Linux
+  variants. All six languages include WebKitGTK requirements, the upgrade from
+  v0.1.7, safe return limits and the private-chain test coverage.
 - The Lokihub pages download 0.5.2 instead of 0.4.0, with the builds for Ubuntu 24.04.
   They say what an upgrade from 0.4.0 erases and that AppImages need WebKitGTK
   installed. The macOS server link is gone: there is no such build. All six languages.
