@@ -1,0 +1,16 @@
+---
+title: "Lokihub 0.5.2"
+description: Lokihub 0.5.2 fixes the Linux desktop app's window. Upgrade from 0.5.0 or 0.5.1 by installing over it; from 0.4.0, follow the 0.5.0 steps first.
+sidebar_label: "0.5.2"
+---
+
+Lokihub 0.5.2 fixes the Linux desktop app.
+
+- **Linux desktop**: every `.deb` and AppImage build is started in CI before publication. An AppImage needs WebKitGTK installed on the system; without it, it closes by itself. RPM packages have no installation or startup check.
+
+## Upgrading
+
+- **From 0.5.0 or 0.5.1**: back up the hub's data folder, then install 0.5.2 over it. Your hub keeps its data.
+- **From 0.4.0**: follow [the upgrade steps](/lokihub/releases/0.5.0) first. The hub needs a new, empty database, so it forgets what each member holds.
+
+[Download 0.5.2](/lokihub/downloads), or see [the release on GitHub](https://github.com/flokiorg/lokihub/releases/tag/0.5.2).
