@@ -2,6 +2,7 @@
 title: "Upgrade to Lokihub 0.5.0"
 description: Lokihub 0.5.0 needs a database reset. What a reset erases, and how to back up and settle with your members first.
 sidebar_label: "0.5.0"
+sidebar_position: 2
 ---
 
 :::danger Read this before you upgrade from 0.4.0
@@ -11,6 +12,8 @@ The hub's own records don't carry over. Lokihub 0.5.0 can't use a database from 
 :::
 
 If you can't do that now, stay on 0.4.0 until you can.
+
+The newest version is [0.5.2](/lokihub/releases/0.5.2). It needs the same steps, so install it in place of 0.5.0.
 
 ## What a Reset Erases
 
@@ -81,13 +84,13 @@ Keep the copy private, because it contains your hub's keys. Keep your 0.4.0 inst
 
 1. With Lokihub stopped, check that your backup copy is complete.
 2. Move `nwc.db` and the files whose names start with `nwc.db` out of the data folder. With PostgreSQL, point `DATABASE_URI` to a new, empty database.
-3. Install 0.5.0 from the [GitHub release](https://github.com/flokiorg/lokihub/releases/tag/0.5.0) and start it.
+3. Install [the newest version](/lokihub/downloads) and start it.
 4. Set it up as a new hub: connect it to the same FLND node and choose a relay.
 5. Connect your apps again, and create new wallets for your members.
 
 ## If You Need the Old Records
 
-Stop 0.5.0 and move its database files out of the data folder. Then put your backup back and start 0.4.0. It won't know about anything that happened after the backup.
+Stop the new version and move its database files out of the data folder. Then put your backup back and start 0.4.0. It won't know about anything that happened after the backup.
 
 ## Release Notes
 

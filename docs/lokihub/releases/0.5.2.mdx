@@ -1,16 +1,31 @@
 ---
 title: "Lokihub 0.5.2"
-description: Lokihub 0.5.2 fixes the Linux desktop app's window. Upgrade from 0.5.0 or 0.5.1 by installing over it; from 0.4.0, follow the 0.5.0 steps first.
+description: Lokihub 0.5.2 makes the Linux desktop app open its window, and points to the community on Nostr. How to upgrade, and what was tested.
 sidebar_label: "0.5.2"
+sidebar_position: 1
 ---
 
-Lokihub 0.5.2 fixes the Linux desktop app.
-
-- **Linux desktop**: every `.deb` and AppImage build is started in CI before publication. An AppImage needs WebKitGTK installed on the system; without it, it closes by itself. RPM packages have no installation or startup check.
+Lokihub 0.5.2 makes the Linux desktop app open its window. Together with 0.5.1, it also replaces the old Discord links: help now leads to [How to join](/join), because our community is on Nostr. Nothing changes in the wallet, the node or the database since 0.5.0.
 
 ## Upgrading
 
 - **From 0.5.0 or 0.5.1**: back up the hub's data folder, then install 0.5.2 over it. Your hub keeps its data.
 - **From 0.4.0**: follow [the upgrade steps](/lokihub/releases/0.5.0) first. The hub needs a new, empty database, so it forgets what each member holds.
 
-[Download 0.5.2](/lokihub/downloads), or see [the release on GitHub](https://github.com/flokiorg/lokihub/releases/tag/0.5.2).
+[Download 0.5.2](/lokihub/downloads)
+
+## Linux Desktop App
+
+- **No earlier Linux desktop package opens its window.** On Linux, take 0.5.2.
+- **AppImages need WebKitGTK installed on your system.** Without it, the app ends right after the start. On Ubuntu, the package is `libwebkit2gtk-4.1-0` for files with `ubuntu24.04` in their name, and `libwebkit2gtk-4.0-37` for the others.
+
+## What We Tested
+
+- The Linux server, upgraded from 0.5.0 to 0.5.2 on a private test chain. It kept its password, its member and its records.
+- Each `.deb` and AppImage build: it opens its window and draws its page.
+
+Not tested: installing or starting the RPM packages, and upgrading the desktop app over an older one.
+
+## Release Notes
+
+See the [full list of changes in 0.5.2](https://github.com/flokiorg/lokihub/releases/tag/0.5.2).

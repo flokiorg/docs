@@ -15,13 +15,15 @@ Dernière version : **0.5.2** — [Voir sur GitHub](https://github.com/flokiorg/
 :::warning[Vous avez la 0.4.0 ?]
 Lisez [les étapes de mise à niveau](/lokihub/releases/0.5.0) (en anglais) avant d'installer. Vos pièces et vos canaux restent dans votre nœud FLND, mais le hub a besoin d'une nouvelle base de données vide : il oublie donc ce que possède chaque membre.
 
-Depuis la 0.5.0, installez cette version par-dessus : votre hub garde ses données.
+Depuis la 0.5.0 ou la 0.5.1, installez cette version par-dessus : votre hub garde ses données.
 :::
 
 ## Fichiers à télécharger
 
-:::warning[Linux desktop app]
-L'AppImage a besoin de WebKitGTK installé sur votre système : 4.1 sur Ubuntu 24.04, 4.0 sur Ubuntu 22.04. Sans lui, l'AppImage se ferme seule. Les paquets RPM n'ont aucun contrôle d'installation ni de démarrage.
+:::warning[Application de bureau Linux]
+- Sous Linux, aucun paquet de bureau antérieur à la 0.5.2 n'ouvre sa fenêtre.
+- Une AppImage a besoin que WebKitGTK soit installé sur votre système : sans lui, l'application se ferme juste après le démarrage. Sur Ubuntu, le paquet est `libwebkit2gtk-4.1-0` pour les fichiers `ubuntu24.04` et `libwebkit2gtk-4.0-37` pour les autres.
+- Nous n'avons pas essayé d'installer ni de lancer les paquets RPM.
 :::
 
 ### Bureau (Desktop)
@@ -79,7 +81,7 @@ Si votre système d'exploitation signale le binaire comme non vérifié, vous de
   ```
 - **Debian/Ubuntu** :
   ```bash
-  sudo dpkg -i lokihub-*.deb
+  sudo apt install ./lokihub-*.deb
   ```
 - **Fedora/RHEL** :
   ```bash

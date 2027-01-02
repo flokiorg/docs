@@ -14,13 +14,15 @@ Latest Release: **0.5.2** — [View on GitHub](https://github.com/flokiorg/lokih
 :::warning[Upgrading from 0.4.0?]
 Read [the upgrade steps](/lokihub/releases/0.5.0) before you install. Your coins and channels stay in your FLND node, but the hub needs a new, empty database, so it forgets what each member holds.
 
-From 0.5.0, install this version over it: your hub keeps its data.
+From 0.5.0 or 0.5.1, install this version over it: your hub keeps its data.
 :::
 
 ## Download Assets
 
 :::warning[Linux desktop app]
-The AppImage needs WebKitGTK installed on your system: WebKitGTK 4.1 on Ubuntu 24.04, 4.0 on Ubuntu 22.04. Without it the AppImage closes by itself. RPM packages have no installation or startup check.
+- On Linux, no desktop package before 0.5.2 opens its window.
+- An AppImage needs WebKitGTK installed on your system: without it, the app ends right after the start. On Ubuntu, the package is `libwebkit2gtk-4.1-0` for the `ubuntu24.04` files and `libwebkit2gtk-4.0-37` for the others.
+- We haven't tried installing or starting the RPM packages.
 :::
 
 ### Desktop
@@ -78,7 +80,7 @@ If your OS flags the binary as unverified, you may need to explicitly allow it i
   ```
 - **Debian/Ubuntu**:
   ```bash
-  sudo dpkg -i lokihub-*.deb
+  sudo apt install ./lokihub-*.deb
   ```
 - **Fedora/RHEL**:
   ```bash
