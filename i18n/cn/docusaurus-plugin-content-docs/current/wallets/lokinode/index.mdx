@@ -28,31 +28,31 @@ import Heading from '@theme/Heading';
       </p>
 
       <div className="lokinode-download-buttons">
-        <a className="lokinode-btn lokinode-btn--win" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-windows-v0.1.7.zip">
+        <a className="lokinode-btn lokinode-btn--win" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-windows-v0.1.9.zip">
           <Monitor size={24} className="lokinode-btn-icon" /> 
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">Windows</span>
             <span className="lokinode-btn-sub">.zip (64 位)</span>
           </div>
         </a>
-        <a className="lokinode-btn lokinode-btn--mac" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-macos-v0.1.7.dmg">
+        <a className="lokinode-btn lokinode-btn--mac" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-macos-v0.1.9.dmg">
           <Apple size={24} className="lokinode-btn-icon" />
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">macOS</span>
             <span className="lokinode-btn-sub">Intel 和 Apple 芯片</span>
           </div>
         </a>
-        <a className="lokinode-btn lokinode-btn--linux" href="https://github.com/flokiorg/lokinode/releases/download/v0.1.7/lokinode-linux-amd64-v0.1.7.deb">
+        <a className="lokinode-btn lokinode-btn--linux" href="#downloads">
           <Terminal size={24} className="lokinode-btn-icon" />
           <div className="lokinode-btn-text">
             <span className="lokinode-btn-title">Linux</span>
-            <span className="lokinode-btn-sub">.deb (Debian/Ubuntu)</span>
+            <span className="lokinode-btn-sub">amd64 / arm64</span>
           </div>
         </a>
       </div>
       
       <div className="lokinode-hero-meta">
-        <span className="meta-item"><Activity size={14} /> 版本 0.1.7</span>
+        <span className="meta-item"><Activity size={14} /> 版本 0.1.9</span>
         <Link className="meta-item" href="https://github.com/flokiorg/lokinode" style={{color: 'inherit', textDecoration: 'none'}}>
           <Shield size={14} /> 开源
         </Link>
@@ -260,17 +260,55 @@ Lokinode 是一个跨平台桌面应用程序，为运行和管理 Flokicoin 全
 - **节点管理**：监控区块高度、同步状态和内存池提示。直接在界面中查看应用程序日志。
 - **多节点配置文件**：在同一台机器上运行和管理多个节点。Lokinode 会自动跟踪您的数据目录和配置，允许您快速在不同的节点配置文件之间切换。
 
+<Heading as="h2" id="downloads">下载</Heading>
+
+v0.1.9 是当前稳定版。上方按钮和下方文件均下载此版本。
+
+Linux：Ubuntu 24.04 或其他使用 WebKitGTK 4.1 的系统请选择文件名含 `ubuntu24.04` 的版本。其他 Linux 文件需要 WebKitGTK 4.0，例如 Ubuntu 22.04。请根据处理器选择 amd64（x86_64）或 arm64（aarch64）。
+
+| 平台 | 下载 |
+| --- | --- |
+| Windows amd64 (x86_64) | [lokinode-windows-v0.1.9.zip](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-windows-v0.1.9.zip) |
+| macOS (Intel amd64 / Apple Silicon arm64) | [lokinode-macos-v0.1.9.dmg](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-macos-v0.1.9.dmg) |
+| Linux amd64 / WebKitGTK 4.0 / deb | [lokinode-linux-amd64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-amd64-v0.1.9.deb) |
+| Linux arm64 / WebKitGTK 4.0 / deb | [lokinode-linux-arm64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-arm64-v0.1.9.deb) |
+| Linux x86_64 / WebKitGTK 4.0 / rpm | [lokinode-linux-x86_64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-x86_64-v0.1.9.rpm) |
+| Linux aarch64 / WebKitGTK 4.0 / rpm | [lokinode-linux-aarch64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-aarch64-v0.1.9.rpm) |
+| Linux amd64 / WebKitGTK 4.0 / AppImage | [lokinode-linux-amd64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-amd64-v0.1.9.AppImage) |
+| Linux arm64 / WebKitGTK 4.0 / AppImage | [lokinode-linux-arm64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-arm64-v0.1.9.AppImage) |
+| Linux amd64 / WebKitGTK 4.1 / deb | [lokinode-linux-ubuntu24.04-amd64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-amd64-v0.1.9.deb) |
+| Linux arm64 / WebKitGTK 4.1 / deb | [lokinode-linux-ubuntu24.04-arm64-v0.1.9.deb](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-arm64-v0.1.9.deb) |
+| Linux x86_64 / WebKitGTK 4.1 / rpm | [lokinode-linux-ubuntu24.04-x86_64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-x86_64-v0.1.9.rpm) |
+| Linux aarch64 / WebKitGTK 4.1 / rpm | [lokinode-linux-ubuntu24.04-aarch64-v0.1.9.rpm](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-aarch64-v0.1.9.rpm) |
+| Linux amd64 / WebKitGTK 4.1 / AppImage | [lokinode-linux-ubuntu24.04-amd64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-amd64-v0.1.9.AppImage) |
+| Linux arm64 / WebKitGTK 4.1 / AppImage | [lokinode-linux-ubuntu24.04-arm64-v0.1.9.AppImage](https://github.com/flokiorg/lokinode/releases/download/v0.1.9/lokinode-linux-ubuntu24.04-arm64-v0.1.9.AppImage) |
+
+[发布说明](https://github.com/flokiorg/lokinode/releases/tag/v0.1.9)
+
+:::warning[Linux 依赖和检查范围]
+v0.1.9-rc1 之前的 Linux 桌面包均无法打开窗口。请使用稳定版 v0.1.9。AppImage 需要系统已安装 WebKitGTK：`ubuntu24.04` 文件需要 `libwebkit2gtk-4.1-0`，其他文件需要 `libwebkit2gtk-4.0-37`（Ubuntu 包名）。缺少依赖时，AppImage 会退出。`.deb` 会自动安装依赖。每个 `.deb` 和 AppImage 都通过了启动和页面绘制检查；RPM 安装和启动尚未测试。
+:::
+
+## 从 v0.1.7 升级
+
+1. 准备好 24 个助记词，并单独保存一份 `channel.backup` 副本。
+2. 如果 `flnd.conf` 设置了 `tor.v2`，请删除该行：此选项已移除，保留它将无法启动节点。
+3. 关闭 Lokinode，包括系统托盘进程。用 v0.1.9 覆盖安装旧版，并保留当前数据目录。无需重置数据。
+4. 启动 Lokinode，像以前一样解锁钱包。首次启动会一次性建立区块头索引，可能需要更长时间。
+
+调用旧版 `SendPayment`、`SendToRoute` 或 `TrackPayment` RPC 的程序需要改用对应的 V2 接口。Lokihub 已使用 V2。
+
+私有测试链上的默认数据库测试已通过：带开放通道的节点经历 v0.1.7 → v0.1.9 → v0.1.7 → v0.1.9，保留身份和余额，每阶段均完成双向支付，然后升级对端并协作关闭通道。Ubuntu 24.04 amd64 覆盖安装旧版应用并启动也已通过。这不代表已测试真实网络、Windows/macOS 图形界面的升级或回退、其他数据库后端或启动失败后的恢复。
+
+## 退回 v0.1.7
+
+:::warning[保留通道的当前数据]
+使用默认数据库时，关闭 Lokinode 并覆盖安装 v0.1.7，继续使用同一份当前数据目录。有开放通道时，切勿恢复该目录的旧副本：过时的通道状态可能导致通道资金损失。如果 `db.backend` 是 `sqlite` 或 `postgres`，不要回退：此情况尚未测试，旧版可能误将已关闭通道视为开放通道。在 Linux 上，v0.1.7 无法打开窗口，因此回退不能得到可用的桌面应用。
+:::
+
+设置 → 关于中的“Join us”链接至[社区页面](/join)。我们的社区位于 Nostr，入口即将开放。
+
 ## 安装与设置
-
-:::warning[Linux：窗口无法打开]
-v0.1.8 及更早的所有 Linux 安装包都无法打开窗口，包括 v0.1.7。在修复版本发布之前，请使用 [tWallet](/wallets/twallet)：它与 Lokinode 共用默认数据文件夹。
-:::
-
-:::note[已经安装了 v0.1.8？]
-v0.1.8 是预发布版本。我们只测试过从正常运行的节点用同一份数据退回 v0.1.7。从无法启动的节点退回尚未测试。
-
-如果您有未关闭的通道，切勿恢复数据文件夹的旧副本：这可能使您失去通道中的币。
-:::
 
 :::tip[从 tWallet 迁移？]
 如果您已经在使用 [**tWallet**](/wallets/twallet)，**无需迁移**。您的 24 个助记词完全兼容。更棒的是，由于这两个应用程序共享相同的默认数据目录，Lokinode 将自动检测您现有的节点。您只需启动应用程序并开启默认节点配置文件，**无需任何设置**。
